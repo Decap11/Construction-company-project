@@ -1,0 +1,387 @@
+/****1024px and below*****/
+
+@media (max-width: 64em) {
+  html {
+    font-size: 56.3%;
+  }
+
+  .section1 {
+    max-width: 10rem;
+  }
+
+  .main-nav-list {
+    gap: 2.4rem;
+  }
+
+  .card-container {
+    grid-template-rows: 2fr 1fr;
+  }
+}
+
+/*******950px and below*****/
+@media (max-width: 60em) {
+  html {
+    font-size: 53%;
+  }
+
+  .main-nav-list {
+    gap: 2rem;
+  }
+
+  .hero-btns {
+    margin-top: 3.2rem;
+  }
+}
+
+/****fixing the max-width issue @818px*****/
+@media (max-width: 51em) {
+  html {
+    font-size: 50%;
+  }
+}
+
+/****Potrait Tablets- 768px and below*****/
+@media (max-width: 48.3em) {
+  html {
+    /**1rem = 7.2px**/
+    font-size: 45%;
+  }
+
+  .container1 {
+    max-width: 80rem;
+  }
+
+  /* .main-nav-list {
+    display: none;
+  } */
+
+  .section-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-text-box p {
+    margin-top: 4rem;
+  }
+
+  .hero-btns {
+    justify-content: center;
+    gap: 4.8rem;
+    margin-top: 8rem;
+  }
+
+  .section-mission {
+    height: 95rem;
+  }
+
+  .mission-content-box {
+    grid-template-columns: 1fr;
+    height: 86rem;
+    margin-bottom: 0;
+  }
+
+  .projects-summary {
+    justify-content: center;
+    gap: 4.4rem;
+  }
+
+  .project-summary-details h1 {
+    margin-left: 2.8rem;
+  }
+
+  .card-container {
+    display: flex;
+    height: 100%;
+    width: 100%;
+    margin-bottom: 4rem;
+    gap: 3.2rem;
+  }
+
+  .main-card1,
+  .main-card2,
+  .main-card3 {
+    width: 70%;
+  }
+
+  .main-card1 img,
+  .main-card2 img,
+  .main-card3 img {
+    object-position: center;
+  }
+
+  .section-partnerships {
+    margin-top: 2rem 0 !important;
+    background-color: white;
+    width: 100% !important;
+  }
+
+  .logos-container {
+    height: 6rem;
+  }
+
+  .logos-container img {
+    height: 100%;
+  }
+
+  .section-projects {
+    height: 115rem;
+    margin-bottom: 0;
+  }
+
+  .project-major {
+    grid-template-columns: 1fr;
+    height: 100rem;
+    width: 85rem;
+  }
+
+  .projects-image-box {
+    justify-self: center;
+    column-gap: 9.6rem;
+    row-gap: 4.8rem;
+  }
+
+  /* .projects-image-box:nth-child(4) {
+    width: 10%;
+  } */
+  .projects-image-box img {
+    width: 120%;
+    height: 20rem;
+  }
+
+  .project-list-box {
+    justify-self: center;
+  }
+
+  .section-testimonials {
+    height: 90rem;
+  }
+
+  .testimonials-container {
+    height: 35rem;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    grid-template-rows: 15rem 15rem;
+    gap: 2rem;
+  }
+
+  .testimonial-card {
+    height: 14rem;
+    width: 70rem;
+    padding: 1.6rem 1.2rem;
+    gap: 1.2rem;
+    grid-template-columns: 0.5fr 4fr;
+  }
+
+  .testimonial-card img {
+    width: 4rem;
+    margin-top: 0.4rem;
+    border: 2px outset #108be3;
+  }
+
+  .client-message-box {
+    width: 80%;
+    height: 12rem;
+    margin-top: 0;
+    gap: 1.8rem;
+  }
+
+  .service-cards-container {
+    width: 90%;
+  }
+
+  .service-info h1 {
+    font-size: 1.2rem;
+  }
+
+  .section-contact-us {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-form input {
+    width: 95%;
+  }
+
+  .cta-form select {
+    width: 88%;
+  }
+
+  .cta-form {
+    column-gap: 2rem;
+  }
+
+  .cta-form button {
+    margin-left: 4rem;
+    margin-right: 6rem;
+  }
+
+  .footer {
+    height: 50rem;
+    padding-bottom: 4rem;
+  }
+
+  .grid-footer {
+    column-gap: 1.4rem;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: repeat(6, 1fr);
+    row-gap: 3.6rem;
+  }
+
+  .logo-col,
+  .Address-col {
+    grid-column: span 3;
+  }
+
+  .nav-col {
+    grid-row: 1;
+    grid-column: span 2;
+    margin-bottom: 3.2rem;
+  }
+  .btn-mobile-nav {
+    display: block;
+    z-index: 100;
+  }
+  .main-nav {
+    position: absolute;
+    background-color: hsla(207, 94%, 6%, 0.596);
+    backdrop-filter: blur(10px);
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    transform: translateX(100%);
+    justify-content: center;
+    align-items: center;
+    transition: all 0.5s ease-in;
+    /**hide the navigation***/
+    /**when we use display-none allows no transitions*/
+    /*1) Hide the element visually*/
+    opacity: 0;
+    /*2) Make it unaccessible to mouse and keyboard*/
+    pointer-events: none;
+    /*3) Hide it from screen readers*/
+    visibility: hidden;
+  }
+  .nav-open .main-nav {
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
+    transform: translateX(0);
+  }
+  .main-nav-list {
+    flex-direction: column;
+    gap: 4.8rem;
+  }
+  .main-nav-link:link,
+  .main-nav-link:visited {
+    font-size: 3rem;
+  }
+  .nav-open .icon-mobile-nav[name="close-outline"] {
+    display: block;
+  }
+  .nav-open .icon-mobile-nav[name="menu-outline"] {
+    display: none;
+  }
+}
+
+/****584=36.5em******/
+@media (max-width: 36.5em) {
+  html {
+    font-size: 40%;
+  }
+
+  .main-card1,
+  .main-card2,
+  .main-card3 {
+    width: 50%;
+  }
+
+  .card-container {
+    margin-bottom: 0;
+    height: 20rem;
+  }
+}
+
+/***512****/
+@media (max-width: 32em) {
+  .service-cards-container {
+    grid-template-columns: 1fr 1fr !important;
+    height: 80rem;
+    row-gap: 2.4rem;
+    column-gap: 1.2rem;
+    margin-bottom: 170rem;
+  }
+
+  .service-card {
+    width: 40%;
+    height: 30%;
+  }
+
+  .section-projects {
+    margin-top: 30rem;
+  }
+}
+
+/****488=30.5em******/
+@media (max-width: 30.5em) {
+  html {
+    font-size: 38%;
+  }
+
+  .logos-container {
+    height: 5rem;
+  }
+
+  .main-card1,
+  .main-card2,
+  .main-card3 {
+    width: 45%;
+  }
+}
+
+/****465=29.1en******/
+@media (max-width: 29.1em) {
+  html {
+    font-size: 34%;
+  }
+
+  .main-card1,
+  .main-card2,
+  .main-card3 {
+    width: 40%;
+  }
+
+  .service-cards-container {
+    height: 70rem;
+  }
+
+  .projects-image-box img {
+    width: 100%;
+    height: 16rem;
+  }
+
+  .projects-image-box {
+    height: 36rem;
+    column-gap: 2rem;
+  }
+
+  .project-major {
+    height: 90rem;
+  }
+
+  .testimonial-card {
+    width: 55rem;
+  }
+}
+
+/****366= 22.9****/
+@media (max-width: 22.9em) {
+  html {
+    font-size: 32%;
+  }
+
+  .main-card1,
+  .main-card2,
+  .main-card3 {
+    width: 30%;
+  }
+}
